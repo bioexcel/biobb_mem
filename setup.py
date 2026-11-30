@@ -25,7 +25,7 @@ setuptools.setup(
         'mdahole2',
         'numpy<2.4.0',
     ],
-    python_requires='>=3.10',
+    python_requires='>=3.11',
     entry_points={
         "console_scripts": [
             "cpptraj_density = biobb_mem.ambertools.cpptraj_density:CpptrajDensity.main",
@@ -42,7 +42,6 @@ setuptools.setup(
     },
     classifiers=(
         "Development Status :: 5 - Production/Stable",
-        "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
         "Programming Language :: Python :: 3.13",
