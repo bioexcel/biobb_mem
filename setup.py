@@ -25,7 +25,7 @@ setuptools.setup(
         'mdahole2',
         'numpy<2.4.0',
     ],
-    python_requires='>=3.10,<3.13',
+    python_requires='>=3.10',
     entry_points={
         "console_scripts": [
             "cpptraj_density = biobb_mem.ambertools.cpptraj_density:CpptrajDensity.main",
@@ -45,6 +45,7 @@ setuptools.setup(
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
         "License :: OSI Approved :: Apache Software License",
         "Operating System :: MacOS :: MacOS X",
         "Operating System :: POSIX",
