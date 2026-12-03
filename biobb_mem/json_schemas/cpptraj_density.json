@@ -436,9 +436,9 @@
                 },
                 "bintype": {
                     "type": "string",
-                    "default": "bincenter) Determine whether histogram bin coordinates will be based on bin center (default",
+                    "default": "bincenter",
                     "wf_prop": false,
-                    "description": "or bin edges. ",
+                    "description": "Determine whether histogram bin coordinates will be based on bin center (default) or bin edges. ",
                     "enum": [
                         "bicenter",
                         "binedge"
