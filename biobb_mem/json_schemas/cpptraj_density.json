@@ -440,12 +440,12 @@
                     "wf_prop": false,
                     "description": "Determine whether histogram bin coordinates will be based on bin center (default) or bin edges. ",
                     "enum": [
-                        "bicenter",
+                        "bincenter",
                         "binedge"
                     ],
                     "property_formats": [
                         {
-                            "name": "bicenter",
+                            "name": "bincenter",
                             "description": null
                         },
                         {

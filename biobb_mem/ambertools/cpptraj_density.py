@@ -24,7 +24,7 @@ class CpptrajDensity(BiobbObject):
             * **mask** (*str*) - ("*") Arbitrary number of masks for atom selection; a dataset is created and the output will contain entries for each mask.. Default: all atoms.
             * **delta** (*float*) - (0.25) Resolution, i.e. determines number of slices (i.e. histogram bins).
             * **axis** (*str*) - ("z") Coordinate (axis) for density calculation. Vales: x, y, z.
-            * **bintype** (*str*) - ("bincenter") Determine whether histogram bin coordinates will be based on bin center (default) or bin edges. Values: bicenter, binedge.
+            * **bintype** (*str*) - ("bincenter") Determine whether histogram bin coordinates will be based on bin center (default) or bin edges. Values: bincenter, binedge.
             * **restrict** (*str*) - (None) If specified, only calculate the density within a cylinder or square shape from the specified axis as defined by a distance cutoff. Values: cylinder, square.
             * **cutoff** (*float*) - (None) The distance cutoff for 'restrict'. Required if 'restrict' is specified.
             * **binary_path** (*str*) - ("cpptraj") Path to the cpptraj executable binary.
