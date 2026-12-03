@@ -19,8 +19,7 @@
     "required": [
         "input_top_path",
         "input_traj_path",
-        "output_hole_path",
-        "output_csv_path"
+        "output_hole_path"
     ],
     "properties": {
         "input_top_path": {

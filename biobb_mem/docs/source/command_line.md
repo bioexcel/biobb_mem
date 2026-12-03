@@ -764,7 +764,7 @@ Command:
 ```python
 mda_hole -h
 ```
-    usage: mda_hole [-h] [-c CONFIG] --input_top_path INPUT_TOP_PATH --input_traj_path INPUT_TRAJ_PATH --output_hole_path OUTPUT_HOLE_PATH --output_csv_path OUTPUT_CSV_PATH
+    usage: mda_hole [-h] [-c CONFIG] --input_top_path INPUT_TOP_PATH --input_traj_path INPUT_TRAJ_PATH --output_hole_path OUTPUT_HOLE_PATH [--output_csv_path OUTPUT_CSV_PATH]
     
     Analyze ion channel pores or transporter pathways.
     
@@ -780,6 +780,8 @@ mda_hole -h
                             Path to the input trajectory to be processed. Accepted formats: arc, crd, dcd, ent, gro, inpcrd, mdcrd, mol2, nc, pdb, pdbqt, restrt, tng, trr, xtc, xyz.
       --output_hole_path OUTPUT_HOLE_PATH
                             Path to the output HOLE analysis results. Accepted formats: vmd.
+    
+    optional arguments:
       --output_csv_path OUTPUT_CSV_PATH
                             Path to the output CSV file containing the radius and coordinates of the pore. Accepted formats: csv.
 ### I / O Arguments
